@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-forest: #154237;
+  --color-forest-deep: #0f3229;
+  --color-maroon: #7a1e34;
+  --color-maroon-deep: #5e1527;
+  --color-amber: #f7b917;
+  --color-surface: #f7f7f6;
+  --color-line: #eaeae8;
+}
+
+:root {
+  --brand: #154237;
+  --brand-deep: #0f3229;
+  --brand-soft: #eaf2ef;
+  --accent: #7a1e34;
+  --accent-deep: #5e1527;
+  --accent-soft: #f8ecef;
+  --gold: #f7b917;
+  --ink: #141716;
+  --muted: #646b68;
+  --card: #f7f7f6;
+  --border: #e8e9e7;
+}
+
+[data-theme="maroon"] {
+  --brand: #7a1e34;
+  --brand-deep: #5e1527;
+  --brand-soft: #f8ecef;
+  --accent: #154237;
+  --accent-deep: #0f3229;
+  --accent-soft: #eaf2ef;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: #ffffff;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Subtle architectural grid texture inside hero panels — inspired by the reference Catalog UI */
+.hero-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 38px 38px;
+}
+
+/* Clean custom scrollbars for horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Diagonal editorial cutouts */
+.diag-slice {
+  transform: skewX(-24deg);
+}
+.diag-unskew {
+  transform: skewX(24deg);
+}
+
+/* Smooth fade-up entrance */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-up {
+  animation: fadeUp 0.35s ease-out both;
+}
