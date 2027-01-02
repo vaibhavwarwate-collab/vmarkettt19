@@ -117,20 +117,32 @@ export default function Footer() {
 
               <div>
                 <h4 className="text-xs font-bold uppercase tracking-wider text-white/60 mb-3.5">
-                  Company
+                  Company &amp; Support
                 </h4>
                 <ul className="space-y-2.5 text-sm text-white/85">
                   <li><Link to="/about" className="hover:text-[#F7B917] transition">About Us</Link></li>
-                  <li><Link to="/faq" className="hover:text-[#F7B917] transition">FAQ & Help</Link></li>
+                  <li><Link to="/faq" className="hover:text-[#F7B917] transition">FAQ &amp; Help</Link></li>
                   <li><Link to="/shop?category=clothing" className="hover:text-[#F7B917] transition">Clothing Brands</Link></li>
-                  <li><Link to="/shop?category=accessories" className="hover:text-[#F7B917] transition">Watches & Bags</Link></li>
+                  <li><Link to="/shop?category=accessories" className="hover:text-[#F7B917] transition">Watches &amp; Bags</Link></li>
+                  <li>
+                    <a
+                      href="mailto:vaibhavwarwate@gmail.com?subject=VMarkettt%20Support"
+                      className="inline-flex items-center gap-1.5 text-[#F7B917] hover:underline break-all"
+                    >
+                      <Mail className="h-3.5 w-3.5 shrink-0" />
+                      vaibhavwarwate@gmail.com
+                    </a>
+                  </li>
                 </ul>
               </div>
             </div>
           </div>
 
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-between gap-3 border-t border-white/15 pt-6 text-xs text-white/70">
-            <p>© {new Date().getFullYear()} VMarkettt. Crafted by Vaibhav for CodeAlpha Task 1.</p>
+            <p className="text-center sm:text-left">
+              © {new Date().getFullYear()} VMarkettt · Developed by{' '}
+              <strong className="text-white">Mr. Vaibhav Warwate</strong> (DYP Talsande, Kolhapur, Maharashtra)
+            </p>
             <div className="flex items-center gap-2">
               <span className="rounded-full bg-white/10 px-3 py-1 font-semibold">
                 Coupons: WELCOME25 · FIRST500 · MAROON15

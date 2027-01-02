@@ -114,7 +114,14 @@ export default function FaqPage() {
             Still have a question? Send a message.
           </h2>
           <p className="mt-1 text-sm text-[#646b68]">
-            Your inquiry is stored directly in our Supabase database so our team can assist you.
+            Your inquiry is stored directly in our Supabase database, or email us directly at{' '}
+            <a
+              href="mailto:vaibhavwarwate@gmail.com?subject=VMarkettt%20Support"
+              className="font-bold text-[var(--brand)] hover:underline"
+            >
+              vaibhavwarwate@gmail.com
+            </a>
+            .
           </p>
         </div>
 

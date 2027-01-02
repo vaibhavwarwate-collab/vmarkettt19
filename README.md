@@ -55,3 +55,11 @@ npm run dev
 npm run build
 npm run preview
 ```
+
+---
+
+## Developer & Support
+
+- **Developed By:** Mr. Vaibhav Warwate — student from DYP Talsande, Kolhapur, Maharashtra, with a great vision of empowering e-commerce.
+- **Official Support Email:** [vaibhavwarwate@gmail.com](mailto:vaibhavwarwate@gmail.com)
+- **Live Site:** https://vmarkettt19.vercel.app/

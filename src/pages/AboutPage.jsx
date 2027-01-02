@@ -1,6 +1,16 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ShieldCheck, Sparkles, Truck, Store, ArrowRight } from 'lucide-react';
+import {
+  ShieldCheck,
+  Sparkles,
+  Truck,
+  Store,
+  ArrowRight,
+  GraduationCap,
+  MapPin,
+  Mail,
+  Code2,
+} from 'lucide-react';
 
 export default function AboutPage() {
   return (
@@ -13,7 +23,7 @@ export default function AboutPage() {
           Modern commerce designed for speed, trust &amp; everyday style.
         </h1>
         <p className="mt-4 max-w-2xl text-sm sm:text-base text-white/80 leading-relaxed">
-          Built by Vaibhav as CodeAlpha Internship Task 1, VMarkettt brings together the best parts of multi-category Indian marketplaces — smartphones, laptops, earphones, tablets, shoes, footwear, clothing brands, and peer-to-peer selling — inside a clean, responsive Forest Green, Royal Maroon, and crisp white design system.
+          Developed by <strong className="text-white">Mr. Vaibhav Warwate</strong>, a student from DYP Talsande, Kolhapur, Maharashtra, with a great vision of empowering e-commerce. VMarkettt brings together smartphones, laptops, earphones, tablets, shoes, footwear, clothing brands, and peer-to-peer selling inside a clean, responsive Forest Green, Royal Maroon, and crisp white design system.
         </p>
         <div className="mt-7 flex flex-wrap gap-3">
           <Link
@@ -31,9 +41,56 @@ export default function AboutPage() {
         </div>
       </div>
 
+      {/* Developer Spotlight Card */}
+      <section className="rounded-[30px] border border-[#e7e8e6] bg-gradient-to-br from-[#fafafa] via-white to-[#f8ecef]/60 p-7 sm:p-10 shadow-sm">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div className="flex items-start gap-4 sm:gap-5">
+            <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-[var(--brand)] text-2xl font-extrabold text-white shadow-md ring-4 ring-[#F7B917]/50">
+              VW
+            </span>
+            <div className="space-y-2">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-soft)] px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[var(--accent)]">
+                <Code2 className="h-3.5 w-3.5" /> Developed By
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#141716]">
+                Mr. Vaibhav Warwate
+              </h2>
+              <p className="max-w-2xl text-sm sm:text-base text-[#4f5652] leading-relaxed">
+                A student from <strong>DYP Talsande, Kolhapur, Maharashtra</strong>, with a great vision of empowering e-commerce — building accessible, fast, and modern online buying &amp; selling experiences for everyday users and local sellers.
+              </p>
+              <div className="flex flex-wrap items-center gap-3 pt-1 text-xs font-semibold text-[#555c58]">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-[#e4e5e3] bg-white px-3.5 py-1.5">
+                  <GraduationCap className="h-3.5 w-3.5 text-[var(--brand)]" />
+                  DYP Talsande
+                </span>
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-[#e4e5e3] bg-white px-3.5 py-1.5">
+                  <MapPin className="h-3.5 w-3.5 text-[var(--accent)]" />
+                  Kolhapur, Maharashtra
+                </span>
+                <a
+                  href="mailto:vaibhavwarwate@gmail.com"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-[#e4e5e3] bg-white px-3.5 py-1.5 text-[var(--brand)] hover:border-[var(--brand)] transition"
+                >
+                  <Mail className="h-3.5 w-3.5" />
+                  vaibhavwarwate@gmail.com
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a
+            href="mailto:vaibhavwarwate@gmail.com?subject=VMarkettt%20Support"
+            className="inline-flex shrink-0 self-start md:self-center items-center gap-2 rounded-full bg-[var(--brand)] px-6 py-3 text-sm font-bold text-white shadow-sm hover:bg-[var(--brand-deep)] transition"
+          >
+            <Mail className="h-4 w-4" />
+            Contact Support
+          </a>
+        </div>
+      </section>
+
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
         {[
-          { icon: ShieldCheck, title: 'Email + OTP Security', desc: 'Passwordless 6-digit OTP authentication backed by hashed tokens in SQLite.' },
+          { icon: ShieldCheck, title: 'Supabase Auth Security', desc: 'Gmail OTP / Magic Link and Password authentication backed by Row Level Security.' },
           { icon: Store, title: 'Buy & Sell Platform', desc: 'Shop curated collections or publish your own products directly into the catalog.' },
           { icon: Truck, title: 'Order Processing', desc: 'Real stock deduction, coupon validation, checkout flow, and status tracking.' },
           { icon: Sparkles, title: 'Fully Responsive', desc: 'Engineered cleanly for mobile phones, tablets, laptops, and wide desktop screens.' },
